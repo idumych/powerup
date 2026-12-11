@@ -1,0 +1,13 @@
+{
+  "name": "PowerUp",
+  "title": ["Apps straight", "from the source."],
+  "subtitle": ["Install and update Haiku and Renku OS apps", "from their GitHub, GitLab and Codeberg releases."],
+  "chips": [["Renku OS", ".hpkg"], ["Haiku", ".hpkg"], ["x86_64", "arm64"], ["GitHub", "GitLab · Codeberg"]],
+  "footer": "add by address  ·  find apps  ·  update all",
+  "style": "beos",
+  "cards": [
+    {"path": "../screenshots/renku-find-apps.png", "caption": "Find apps", "crop": [0, 22, 793, 574], "x": 590, "y": 46, "width": 340, "angle": 3},
+    {"path": "../screenshots/renku-add-app.png", "caption": "Add an app", "crop": [0, 22, 472, 268], "x": 610, "y": 400, "width": 300, "angle": -3},
+    {"path": "../screenshots/renku-main-window.png", "caption": "PowerUp · Renku OS", "crop": [0, 22, 734, 536], "x": 870, "y": 150, "width": 380, "angle": -2}
+  ]
+}

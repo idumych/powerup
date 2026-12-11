@@ -1,5 +1,7 @@
 # PowerUp
 
+![PowerUp: Apps straight from the source. Screenshots of Find apps, the Add app window and the main window on Renku OS](docs/hero.png)
+
 Installs and updates apps on Haiku and Renku OS straight from their releases on a
 code forge, like Obtainium does on Android.
 
